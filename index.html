@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KWcreative | Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome (Allowed) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ================= NAVBAR ================= -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <div class="logo">KW<span>creative</span></div>
+
+      <nav class="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#project" class="nav-link">Project</a>
+        <a href="#blog" class="nav-link">Blog</a>
+        <a href="#contact" class="btn-outline">Contact Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= HERO ================= -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+
+      <!-- LEFT -->
+      <div class="hero-text">
+        <span class="hero-greet">Hello Buds</span>
+
+        <h1>
+          I am <span>Kerta Wijaya</span>
+        </h1>
+
+        <h3>Web Developer & Backend Enthusiast</h3>
+
+        <p>
+        Saya memiliki ketertarikan besar dalam pengembangan website dan sistem backend.
+        Saya fokus membangun aplikasi web yang fungsional, efisien, dan mudah digunakan.
+        Dalam proses pengembangan, saya memperhatikan struktur kode, performa aplikasi,
+        serta integrasi antara frontend dan backend agar sistem berjalan stabil dan scalable.
+        Saat ini, saya terus mengembangkan kemampuan sebagai Web Developer dan Backend
+        Enthusiast untuk membangun solusi digital yang dinamis dan dapat diandalkan.
+        </p>
+
+        <div class="hero-actions">
+            <a href="assets/images/CVKertaWijaya.pdf"
+            class="btn-primary"
+            target="_blank"
+            rel="noopener">
+            <i class="fa-solid fa-download"></i> Download CV
+            </a>
+          <a href="#about" class="btn-outline-light">More</a>
+        </div>
+      </div>
+
+      <!-- RIGHT -->
+    <div class="hero-visual">
+    <div class="profile-wrap"></div>
+    <img src="assets/images/profilekerta.png" alt="Profile Photo">
+
+    <div class="socials">
+        <span>Find Me On</span>
+        <div class="social-row">
+        <a class="social" href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a class="social" href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+    </div>
+    </div>
+
+
+    </div>
+  </section>
+
+  <!-- ================= WHAT DO I OFFER (SLIDER) ================= -->
+  <section id="about" class="offer">
+    <div class="container offer-wrap">
+      <p class="section-kicker">What Do I Offer</p>
+      <h2 class="section-title">
+        Membangun Solusi Digital Profesional<br/>
+        sesuai dengan Kebutuhan Klien
+      </h2>
+
+      <div class="offer-slider">
+        <button class="slider-btn prev" id="offerPrev" aria-label="Previous">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="offer-viewport" id="offerViewport">
+          <div class="offer-track" id="offerTrack">
+            <!-- SLIDE 1 -->
+            <article class="offer-card" data-title="Content Design">
+              <div class="offer-iconbox">
+                <img src="assets/images/appdev.png" alt="Content Design Icon">
+              </div>
+              <h3>App Developer</h3>
+            </article>
+
+            <!-- SLIDE 2 (ACTIVE) -->
+            <article class="offer-card is-active" data-title="Mobile App Design">
+              <div class="offer-iconbox">
+                <img src="assets/images/backend.png" alt="Mobile App Design Icon">
+              </div>
+              <h3>Backend Enthusiast</h3>
+            </article>
+
+            <!-- SLIDE 3 -->
+            <article class="offer-card" data-title="Web Design">
+              <div class="offer-iconbox">
+                <img src="assets/images/webdev.png" alt="Web Design Icon">
+              </div>
+              <h3>Web Developerr</h3>
+            </article>
+          </div>
+        </div>
+
+        <button class="slider-btn next" id="offerNext" aria-label="Next">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <div class="slider-dots" id="offerDots" aria-label="Offer Slider Dots"></div>
+    </div>
+  </section>
+
+  <!-- ================= STATISTICS ================= -->
+  <section class="stats">
+    <div class="container stats-grid">
+      <div class="stat-box">
+        <div class="stat-num">10</div>
+        <div class="stat-label">Clients Order</div>
+      </div>
+
+      <div class="stat-box stat-highlight">
+        <div class="stat-num">10</div>
+        <div class="stat-label">Completed Projects</div>
+      </div>
+
+      <div class="stat-box">
+        <div class="stat-num">4.5</div>
+        <div class="stat-label">Stars Rating</div>
+      </div>
+
+      <div class="stat-box">
+        <div class="stat-num">06</div>
+        <div class="stat-label">Months of Experience</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= LATEST PROJECT ================= -->
+  <section id="project" class="project">
+    <div class="container">
+      <div class="project-head">
+        <h2 class="section-title small">Latest Project</h2>
+      </div>
+
+      <div class="project-list">
+        <article class="project-item">
+          <div class="project-thumb">
+            <img src="assets/images/project-1.png" alt="Project Thumbnail">
+          </div>
+          <div class="project-info">
+            <h3>PengaduanMahasiswa</h3>
+          </div>
+          <a href="project-detail.html?id=1" class="project-btn">View Details</a>
+        </article>
+
+        <article class="project-item">
+          <div class="project-thumb">
+            <img src="assets/images/project-2.png" alt="Project Thumbnail">
+          </div>
+          <div class="project-info">
+            <h3>ToDoList</h3>
+          </div>
+          <a href="project-detail.html?id=2" class="project-btn">View Details</a>
+        </article>
+
+        <article class="project-item">
+          <div class="project-thumb">
+            <img src="assets/images/project-3.png" alt="Project Thumbnail">
+          </div>
+          <div class="project-info">
+            <h3>Keuanganku</h3>
+          </div>
+          <a href="project-detail.html?id=3" class="project-btn">View Details</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CALL TO ACTION ================= -->
+  <section class="cta">
+    <div class="container cta-box">
+      <div class="cta-left">
+        <h3>Have any project in mind?</h3>
+        <p>I'm available for freelancing</p>
+      </div>
+      <div class="cta-right">
+        <a href="#project" class="btn-outline-light tight">More Projects</a>
+        <a href="#contact" class="btn-primary tight">Email Me</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= WHY HIRE ME ================= -->
+  <section class="whyhire">
+    <div class="container">
+      <h2 class="section-title small center">Why Hire Me</h2>
+
+      <div class="why-grid">
+        <article class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-briefcase"></i></div>
+          <h3>Workaholic</h3>
+        <p>Saya adalah pribadi yang tidak bisa diam tanpa melakukan sesuatu. Saya selalu terdorong untuk tetap produktif dan memanfaatkan waktu dengan baik.</p>
+        </article>
+
+        <article class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-comments"></i></div>
+          <h3>Communicative</h3>
+        <p>Saya memiliki kemampuan komunikasi yang baik, baik secara lisan maupun tulisan, sehingga mampu menyampaikan ide dan pesan dengan jelas kepada orang lain.</p>        
+        </article>
+
+        <article class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-thumbs-up"></i></div>
+          <h3>Cooperative</h3>
+          <p>Di balik proyek yang sukses, selalu ada kerja tim yang solid. Saya mampu bekerja sama dengan baik, beradaptasi, dan menjaga konsistensi dalam tim.</p>
+        </article>
+
+        <article class="why-card">
+          <div class="why-icon"><i class="fa-solid fa-gem"></i></div>
+          <h3>Perfectionist</h3>
+          <p>Saya memiliki kepekaan tinggi terhadap detail dan konsistensi. Standar kualitas yang tinggi selalu menjadi fokus utama dalam setiap hasil pekerjaan.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= TESTIMONIALS (SLIDER) ================= -->
+  <section class="testi">
+    <div class="container">
+      <p class="section-kicker center">Testimonials</p>
+      <h2 class="section-title small center">What Do They Say About Me</h2>
+
+      <div class="testi-slider">
+        <button class="slider-btn prev" id="testiPrev" aria-label="Previous">
+          <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="testi-viewport">
+          <div class="testi-track" id="testiTrack">
+            <!-- Slide 1 -->
+            <article class="testi-card">
+              <div class="testi-person">
+                <div class="testi-avatar">
+                  <img src="assets/images/testi-1.jpg" alt="Avatar">
+                </div>
+                <div>
+                  <div class="testi-name">Sandi</div>
+                  <div class="testi-role">Sahabat</div>
+                </div>
+              </div>
+              <p class="testi-quote">
+                KWcreative adalah desainer terbaik yang pernah saya ajak bekerja sama.
+                Desain UI yang dibuat terlihat sangat modern dan profesional.
+                Ia benar-benar memahami apa yang saya butuhkan dan mampu memberikan hasil di atas ekspektasi.
+              </p>
+            </article>
+
+            <!-- Slide 2 -->
+            <article class="testi-card">
+              <div class="testi-person">
+                <div class="testi-avatar">
+                  <img src="assets/images/testi-2.jpg" alt="Avatar">
+                </div>
+                <div>
+                  <div class="testi-name">Ahmad</div>
+                  <div class="testi-role">Teman</div>
+                </div>
+              </div>
+              <p class="testi-quote">
+                Respons cepat, eksekusi rapi, serta tata letak yang terasa premium.
+                Hasil akhir sesuai dengan target desain dan konsisten di seluruh halaman.
+              </p>
+            </article>
+
+            <!-- Slide 3 -->
+            <article class="testi-card">
+              <div class="testi-person">
+                <div class="testi-avatar">
+                  <img src="assets/images/testi-3.jpg" alt="Avatar">
+                </div>
+                <div>
+                  <div class="testi-name">Rico</div>
+                  <div class="testi-role">Teman</div>
+                </div>
+              </div>
+              <p class="testi-quote">
+                Perhatian terhadap detail sangat kuat, komunikasi lancar, dan setiap bagian ditata dengan spacing yang tepat serta tampilan modern.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <button class="slider-btn next" id="testiNext" aria-label="Next">
+          <i class="fa-solid fa-chevron-right"></i>
+        </button>
+      </div>
+
+      <div class="slider-dots" id="testiDots" aria-label="Testimonial Slider Dots"></div>
+    </div>
+  </section>
+
+  <!-- ================= TOOLS & SKILLS ================= -->
+  <section class="skills" id="blog">
+    <div class="container">
+      <h2 class="section-title small center">Tools and Skills</h2>
+
+      <div class="skills-row">
+        <div class="skill-tile">
+          <img src="assets/images/laravel.png" alt="laravel">
+        </div>
+        <div class="skill-tile">
+          <img src="assets/images/php.png" alt="PHP">
+        </div>
+        <div class="skill-tile">
+          <img src="assets/images/html.png" alt="HTML">
+        </div>
+        <div class="skill-tile">
+          <img src="assets/images/css.png" alt="CSS">
+        </div>
+        <div class="skill-tile">
+          <img src="assets/images/js.png" alt="js">
+        </div>
+        <div class="skill-tile">
+          <img src="assets/images/phpmyadmin.png" alt="phpmyadmin">
+        </div>
+        <div class="skill-tile">
+          <img src="assets/images/tailwind.png" alt="tailwind">
+        </div>
+        <div class="skill-tile">
+          <img src="assets/images/mysql.png" alt="mysql">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= GET IN TOUCH (FOOTER) ================= -->
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+
+      <div class="footer-left">
+        <h3>Get in Touch</h3>
+        <p>For business inquiry please contact me below!</p>
+
+        <ul class="contact-list">
+          <li>
+            <span class="contact-ico"><i class="fa-solid fa-envelope"></i></span>
+            <span>wkerta644@gmail.com</span>
+          </li>
+          <li>
+            <span class="contact-ico"><i class="fa-solid fa-location-dot"></i></span>
+            <span>Indonesia</span>
+          </li>
+        </ul>
+      </div>
+
+      <div class="footer-right">
+        <div class="footer-deco">
+          <span class="deco-line l1"></span>
+          <span class="deco-line l2"></span>
+          <span class="deco-line l3"></span>
+          <span class="deco-dot d1"></span>
+          <span class="deco-dot d2"></span>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© 2025 KWcreative. All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

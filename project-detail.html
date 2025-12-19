@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Project Detail | KWcreative</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- =============== NAVBAR (SAMA) =============== -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <div class="logo">KW<span>creative</span></div>
+    <nav class="nav-menu">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="index.html#project" class="nav-link active">Project</a>
+      <a href="index.html#contact" class="btn-outline">Contact Me</a>
+    </nav>
+  </div>
+</header>
+
+<section class="project-detail">
+  <div class="container detail-wrap">
+
+    <a href="index.html#project" class="back-link">
+      ← Back to Projects
+    </a>
+
+    <div class="detail-header">
+      <h1 id="projectTitle"></h1>
+      <p class="detail-sub" id="projectSubtitle"></p>
+    </div>
+
+    <div class="detail-thumb">
+      <img id="projectImage" alt="Project Preview">
+    </div>
+
+    <div class="detail-grid">
+      <!-- LEFT -->
+      <div class="detail-text">
+        <h3>Project Overview</h3>
+        <p id="projectDescription"></p>
+
+        <h3>What I Did</h3>
+        <ul id="projectTasks"></ul>
+
+        <h3>Tech Stack</h3>
+        <div class="tech-stack" id="projectTech"></div>
+      </div>
+
+      <!-- RIGHT -->
+      <aside class="detail-meta">
+        <div class="meta-item">
+          <span>Client</span>
+          <strong id="projectClient"></strong>
+        </div>
+        <div class="meta-item">
+          <span>Category</span>
+          <strong id="projectCategory"></strong>
+        </div>
+        <div class="meta-item">
+          <span>Duration</span>
+          <strong id="projectDuration"></strong>
+        </div>
+        <div class="meta-item">
+          <span>Role</span>
+          <strong id="projectRole"></strong>
+        </div>
+
+        <a href="#" class="btn-primary full">Visit Project</a>
+      </aside>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- =============== FOOTER (SAMA) =============== -->
+<footer class="footer">
+  <div class="container footer-bottom">
+    <span>© 2025 KWcreative. All rights reserved.</span>
+  </div>
+</footer>
+<script src="js/project-detail.js"></script>
+</body>
+</html>
